@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Noor Afifa — Data Analyst Resume (1-Page A4)</title>
+  <style>
+    :root {
+      --accent: #0f6b63;
+      --accent-soft: #eef5f4;
+      --ink: #1a2124;
+      --muted: #4b555c;
+      --rule: #c6d6d4;
+    }
+
+    @page {
+      size: A4;
+      margin: 0.34in 0.42in;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+      color: var(--ink);
+      background: #e6eceb;
+      font-size: 8.55pt;
+      line-height: 1.38;
+    }
+
+    .toolbar {
+      max-width: 8.27in;
+      margin: 12px auto 0;
+      background: #1a2124;
+      color: #f4f7f7;
+      padding: 9px 14px;
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 8.3pt;
+    }
+
+    .toolbar button {
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      padding: 6px 14px;
+      border-radius: 4px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .toolbar button:hover {
+      background: #0b524c;
+    }
+
+    .page {
+      width: 8.27in;
+      height: 11.69in;
+      margin: 10px auto 22px;
+      background: #ffffff;
+      padding: 0.36in 0.44in 0.32in;
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.12);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 7px;
+      margin-bottom: 8px;
+    }
+
+    .header-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 12px;
+    }
+
+    h1 {
+      font-size: 21pt;
+      font-weight: 700;
+      color: #13191b;
+      letter-spacing: 0.15px;
+      line-height: 1.05;
+    }
+
+    .headline {
+      font-size: 8.7pt;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      margin-top: 2px;
+    }
+
+    .contact {
+      text-align: right;
+      font-size: 7.95pt;
+      color: var(--muted);
+      line-height: 1.42;
+    }
+
+    .contact a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .summary {
+      margin-top: 7px;
+      font-size: 8.25pt;
+      color: #263035;
+      line-height: 1.36;
+    }
+
+    section {
+      margin-top: 12px;
+    }
+
+    h2 {
+      font-size: 8.3pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.7px;
+      color: var(--accent);
+      border-bottom: 1.1px solid var(--rule);
+      padding-bottom: 2px;
+      margin-bottom: 5px;
+    }
+
+    /* Side-by-side Skills Grid */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4.5px 14px;
+    }
+
+    .skill-box {
+      background: var(--accent-soft);
+      border-left: 2.5px solid var(--accent);
+      padding: 4px 7px;
+      font-size: 7.95pt;
+      line-height: 1.28;
+      color: #243035;
+    }
+
+    .skill-box strong {
+      display: block;
+      font-size: 7.65pt;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      color: var(--accent);
+      margin-bottom: 1px;
+    }
+
+    .skill-box.span-full {
+      grid-column: 1 / -1;
+    }
+
+    .entry {
+      margin-bottom: 9.5px;
+      break-inside: avoid;
+    }
+
+    .entry:last-child {
+      margin-bottom: 0;
+    }
+
+    .row-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+    }
+
+    .org {
+      font-size: 9pt;
+      font-weight: 700;
+      color: #13191b;
+    }
+
+    .org .sub-note {
+      font-weight: 400;
+      font-size: 7.8pt;
+      color: var(--muted);
+    }
+
+    .date {
+      font-size: 8pt;
+      font-weight: 600;
+      color: #364147;
+      white-space: nowrap;
+    }
+
+    .role {
+      font-size: 8.15pt;
+      font-weight: 600;
+      color: var(--accent);
+      margin-top: 0.5px;
+      margin-bottom: 2.5px;
+    }
+
+    ul {
+      padding-left: 14px;
+    }
+
+    li {
+      font-size: 8.1pt;
+      color: #232d32;
+      line-height: 1.32;
+      margin-bottom: 2.2px;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    li strong {
+      color: #13191b;
+    }
+
+    .kpi-pill {
+      display: inline-block;
+      background: #fff3cd;
+      border: 1px dashed #997404;
+      color: #664d03;
+      padding: 0 3px;
+      border-radius: 2px;
+      font-weight: 600;
+      font-size: 7.7pt;
+    }
+
+    /* Side-by-side Bottom Row: Education + Certifications */
+    .bottom-grid {
+      display: grid;
+      grid-template-columns: 0.92fr 1.38fr;
+      gap: 16px;
+      margin-top: 10px;
+      padding-top: 2px;
+      break-inside: avoid;
+    }
+
+    .edu-degree {
+      font-size: 8.4pt;
+      font-weight: 700;
+      color: #13191b;
+    }
+
+    .edu-school {
+      font-size: 8.05pt;
+      color: var(--muted);
+      margin-top: 1px;
+    }
+
+    .edu-meta {
+      font-size: 8.05pt;
+      color: var(--accent);
+      font-weight: 600;
+      margin-top: 2px;
+    }
+
+    .cert-list {
+      padding-left: 13px;
+    }
+
+    .cert-list li {
+      font-size: 7.95pt;
+      margin-bottom: 2.2px;
+      line-height: 1.28;
+    }
+
+    .cert-list a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .cert-list a:hover {
+      text-decoration: underline;
+    }
+
+    @media print {
+      body {
+        background: #fff;
+      }
+      .toolbar {
+        display: none !important;
+      }
+      .page {
+        width: auto;
+        height: auto;
+        margin: 0;
+        padding: 0;
+        box-shadow: none;
+        overflow: visible;
+      }
+      .kpi-pill {
+        background: none;
+        border: none;
+        padding: 0;
+        color: #13191b;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <span><strong>1-Page A4 Final Resume — Ready to Export!</strong> Click Print &rarr; Save as PDF (Paper size: A4, uncheck Headers &amp; Footers).</span>
+    <button onclick="window.print()">Print / Save PDF</button>
+  </div>
+
+  <main class="page">
+    <header>
+      <div class="header-top">
+        <div>
+          <h1>Noor Afifa</h1>
+          <div class="headline">Data Analyst &nbsp;|&nbsp; Operations Analytics</div>
+        </div>
+        <div class="contact">
+          Bengaluru, India &bull; +91 81976 72367<br />
+          noorafifa39@gmail.com<br />
+          <a href="https://www.linkedin.com/in/noor-afifa-7289b8249" target="_blank">linkedin.com/in/noor-afifa-7289b8249</a> &bull; <a href="https://github.com/NoorAfifa" target="_blank">github.com/NoorAfifa</a>
+        </div>
+      </div>
+
+      <p class="summary">
+        Operations professional with 21 months of experience across healthcare insurance and retail, specialising in data analysis, Excel reporting, SLA monitoring, discrepancy investigation and customer trend analysis. Experienced in managing 90+ active cases, maintaining 95%+ quality scores and achieving 150% of lead generation targets. Skilled in SQL, Advanced Excel and Salesforce CRM, with practical exposure to Power BI, Python (Pandas) and predictive analytics.
+      </p>
+    </header>
+
+    <section>
+      <h2>Technical &amp; Analytical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-box">
+          <strong>Data Analysis &amp; Quality</strong>
+          Exploratory data analysis (EDA), data cleaning &amp; deduplication, validation, reconciliation, anomaly &amp; trend analysis
+        </div>
+        <div class="skill-box">
+          <strong>Business &amp; Ops Analytics</strong>
+          KPI reporting, 30-day SLA monitoring, ageing analysis, root-cause &amp; Pareto analysis, backlog prioritisation, process improvement
+        </div>
+        <div class="skill-box">
+          <strong>Excel &amp; SQL Operations</strong>
+          Power Query ETL, PivotTables, lookups &amp; conditional aggregations; SQL joins, CTEs, window functions, subqueries &amp; percentiles
+        </div>
+        <div class="skill-box">
+          <strong>BI, Programming &amp; Tools</strong>
+          Power BI interactive dashboards &amp; Star Schema, Python (Pandas data prep &amp; EDA), MySQL, Salesforce CRM, GitHub
+        </div>
+        <div class="skill-box span-full">
+          <strong>Applied Analytics &amp; Communication:</strong> Conversion funnel analysis, quote-to-production margin variance analysis, logistic regression risk scoring, model evaluation planning (precision, recall, F1, ROC-AUC), stakeholder escalation reporting
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Professional Experience</h2>
+
+      <div class="entry">
+        <div class="row-top">
+          <span class="org">Sagility India</span>
+          <span class="date">Jan 2026 &ndash; Sep 2026</span>
+        </div>
+        <div class="role">Process Consultant &ndash; Operations | Resolution Team &nbsp;&middot;&nbsp; Bengaluru, India</div>
+        <ul>
+          <li>Monitored and prioritised <strong>90+ active healthcare grievances and insurance appeals</strong> using Excel-based ageing analysis, deadline tracking and a 30-day SLA.</li>
+          <li>Investigated claim discrepancies and payment variations through record reconciliation, identifying recurring issues and escalating findings to relevant departments.</li>
+          <li>Maintained structured operational datasets and prepared reports covering backlog status, case ageing, workload distribution and resolution progress.</li>
+          <li>Identified recurring grievance patterns, raised corrective tickets and reported Power BI correspondence errors while maintaining <strong>95%+ quality scores</strong>.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="row-top">
+          <span class="org">Altruist India Pvt. Ltd.</span>
+          <span class="date">Sep 2024 &ndash; Aug 2025</span>
+        </div>
+        <div class="role">Business Development Associate | Tanishq &nbsp;&middot;&nbsp; Bengaluru, India</div>
+        <ul>
+          <li>Achieved <strong>150% of the daily lead generation target</strong>, averaging 12 qualified leads against a target of 8 through customer profiling and targeted outreach.</li>
+          <li>Independently developed Excel trackers to monitor enquiry categories, ticket status, workload distribution and performance trends.</li>
+          <li>Identified a surge in <strong>digital gold transaction complaints associated with price fluctuations</strong> and escalated analytical findings to the responsible technical team.</li>
+          <li>Maintained and validated <strong>Salesforce CRM</strong> records across 100+ daily customer interactions while achieving <strong>95%+ QA and 90%+ CSAT</strong> scores.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Analytics Projects <span style="font-weight:400;text-transform:none;letter-spacing:0;font-size:7.6pt;color:#4b555c;">(Portfolio Work &bull; Simulated Datasets)</span></h2>
+
+      <div class="entry">
+        <div class="row-top">
+          <span class="org">DORM FURNITURE &mdash; Manufacturing, Supply Chain &amp; BI Analytics</span>
+          <span class="date">Aug 2026 &ndash; Dec 2026</span>
+        </div>
+        <div class="role">Excel (Power Query) &bull; SQL (MySQL) &bull; Power BI &bull; Python (Pandas)</div>
+        <ul>
+          <li>Designed a <strong>6-table Star Schema</strong> connecting 2,450 raw enquiries, 1,110 multi-stage orders and 504 post-delivery 30-day SLA claims; built Power Query &amp; SQL cleaning pipelines resolving 50 duplicate IDs, 126 blank/invalid lead sources and mixed date/city formats.</li>
+          <li>Executed SQL CTE, window-function and percentile analysis uncovering <strong>65.3% vs 20.4%</strong> win rates (&lt;2h vs 24h+ response), <strong>12.8&times; higher peak-season SLA breaches</strong> (7.7% May&ndash;Aug vs 0.6% off-peak) from welding and powder-coating bottlenecks, and <strong>&#8377;67.14L steel-index margin erosion</strong> (27.55% quoted vs 26.47% realised on manufactured lines; 7.5% on resold items).</li>
+          <li>Built a multi-page Power BI dashboard and Pareto analysis showing top 3 claim root causes drive <strong>62.3% of post-delivery tickets</strong>; recommended &lt;2h lead SLAs, pre-peak coating capacity buffers and quote-validity clauses to protect margins.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="row-top">
+          <span class="org">Healthcare Claims &mdash; SLA Breach Risk &amp; Grievance Analytics</span>
+          <span class="date">Jun 2026 &ndash; Dec 2026</span>
+        </div>
+        <div class="role">Excel &bull; SQL (MySQL) &bull; Python (Pandas) &bull; Power BI</div>
+        <ul>
+          <li>Built a claims analytics model on <strong>2,200 cases</strong> (2,138 closed, 62 active, 30 Day-23+ critical) tracking 30-day SLA ageing, workload skew and appeal outcomes; top 3 grievance categories drove <strong>64.1% of volume</strong> (overall breach rate: <strong>34.8%</strong>).</li>
+          <li>Performed SQL risk segmentation and root-cause analysis revealing overloaded examiners breached at <strong>52.3% vs 17.8%</strong> (2.9&times; higher) and missing-doc cases at <strong>52.3% vs 27.4%</strong>, surfaced in a Power BI triage dashboard.</li>
+          <li>Trained a Python logistic-regression model (<strong>ROC-AUC 0.803</strong>, <strong>Recall 71.9%</strong>, Precision 58.0%, F1 64.2%) flagging <strong>41.9% high-risk cases</strong> at intake; recommended workload rebalancing and Day-5 missing-document nudges.</li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="bottom-grid">
+      <div>
+        <h2>Education</h2>
+        <div class="edu-degree">Bachelor of Computer Applications (BCA)</div>
+        <div class="edu-school">Shridevi Degree College, Tumkur</div>
+        <div class="edu-meta">Aug 2025 &nbsp;|&nbsp; CGPA: 9.1 / 10</div>
+      </div>
+
+      <div>
+        <h2>Certifications</h2>
+        <ul class="cert-list">
+          <li><strong>GenAI Powered Data Analytics</strong> &mdash; Tata (Forage) &middot; <a href="https://www.theforage.com/completion-certificates/ifobHAoMjQs9s6bKS/gMTdCXwDdLYoXZ3wG_ifobHAoMjQs9s6bKS_6b13317ed20019c55751ce00_1798047327852_completion_certificate.pdf" target="_blank">Verify PDF</a></li>
+          <li><strong>Operations Job Simulation</strong> &mdash; Goldman Sachs (Forage) &middot; <a href="https://www.theforage.com/completion-certificates/MBA4MnZTNFEoJZGnk/wNge9cjzNTXD2acrv_MBA4MnZTNFEoJZGnk_6b13317ed20019c55751ce00_1798050934563_completion_certificate.pdf" target="_blank">Verify PDF</a></li>
+          <li><strong>Pandas</strong> &mdash; Kaggle &middot; <a href="https://www.kaggle.com/learn/certification/nooorrrrrr/pandas" target="_blank">Verify Certificate</a></li>
+        </ul>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

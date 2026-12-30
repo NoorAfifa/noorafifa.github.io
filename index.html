@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="warm">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Noor Afifa — Data &amp; Operations Analyst</title>
+  <meta name="description" content="Warm, interactive analytics portfolio of Noor Afifa — Data Analyst specialising in operations analytics, SLA risk triage, SQL, Excel Power Query, Power BI, and Python." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="progress-bar" id="progressBar" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Noor Afifa</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#story">My Story</a>
+        <a href="#labs">Interactive Labs</a>
+        <a href="#skills">Capabilities</a>
+        <a href="#credentials">Credentials</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-btn" id="themeToggle" type="button" aria-label="Switch color theme" title="Toggle Warm Sand / Walnut Roast theme">
+          <span class="theme-icon" id="themeIcon">☾</span>
+          <span class="theme-label" id="themeLabel">Walnut</span>
+        </button>
+        <a class="btn btn-sm btn-primary" href="resume.html" target="_blank" rel="noopener">Resume</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow">
+            <span class="pulse-dot"></span>
+            Bengaluru, India &middot; Open to Data Analyst Roles
+          </div>
+          <h1>
+            Turning messy operations into <em>calm, clear</em> decisions.
+          </h1>
+          <p class="hero-sub">
+            Hi, I&rsquo;m <strong>Noor Afifa</strong> &mdash; an operations-minded Data Analyst with 21 months inside healthcare appeals and retail lead generation. I love digging through real-world clutter in Excel, SQL, Power BI, and Python until the bottleneck, the leak, or the next smart move reveals itself.
+          </p>
+          <div class="hero-cta">
+            <a href="#labs" class="btn btn-primary">Explore Interactive Labs <span aria-hidden="true">↓</span></a>
+            <button type="button" class="btn btn-ghost copy-email-btn" data-email="noorafifa39@gmail.com">
+              Copy Email
+            </button>
+            <a href="https://github.com/NoorAfifa" target="_blank" rel="noopener" class="btn btn-link">GitHub ↗</a>
+          </div>
+
+          <div class="hero-stats" aria-label="Key career metrics">
+            <div class="stat-tile">
+              <span class="stat-num" data-count="90" data-suffix="+">0</span>
+              <span class="stat-lbl">Active cases managed</span>
+            </div>
+            <div class="stat-tile">
+              <span class="stat-num" data-count="150" data-suffix="%">0</span>
+              <span class="stat-lbl">Lead target achieved</span>
+            </div>
+            <div class="stat-tile">
+              <span class="stat-num" data-count="95" data-suffix="%+">0</span>
+              <span class="stat-lbl">QA accuracy score</span>
+            </div>
+            <div class="stat-tile">
+              <span class="stat-num" data-count="9.1" data-decimals="1" data-suffix="/10">0</span>
+              <span class="stat-lbl">BCA CGPA (2025)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="portrait-glow" aria-hidden="true"></div>
+          <figure class="portrait-frame">
+            <img src="assets/noor-portrait.jpg" alt="Portrait of Noor Afifa smiling warmly in front of wooden bookshelves" />
+            <figcaption class="portrait-badge">
+              <span class="badge-emoji" aria-hidden="true">✦</span>
+              <div>
+                <strong>Off the clock</strong>
+                <span>Human psychology, books &amp; cycling</span>
+              </div>
+            </figcaption>
+          </figure>
+          <div class="floating-note note-top" aria-hidden="true">
+            <span class="mono-tag">SQL &bull; EXCEL &bull; POWER BI</span>
+            <strong>30-day SLA specialist</strong>
+          </div>
+          <div class="floating-note note-bottom" aria-hidden="true">
+            <span class="mono-tag">PORTFOLIO LAB</span>
+            <strong>3 live data stories below</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Story Timeline -->
+    <section class="section section-alt" id="story">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">My Story</span>
+          <h2>Where intuition met <em>structured data</em></h2>
+          <p>Click any chapter to see what I noticed on the floor, how I broke it down, and what changed.</p>
+        </div>
+
+        <div class="chapter-tabs reveal" role="tablist" aria-label="Career journey chapters">
+          <button class="chapter-tab active" role="tab" aria-selected="true" data-chapter="altruist">
+            <span class="tab-year">Sep 2024 &ndash; Aug 2025</span>
+            <strong>Altruist &middot; Tanishq</strong>
+          </button>
+          <button class="chapter-tab" role="tab" aria-selected="false" data-chapter="bca">
+            <span class="tab-year">Graduated Aug 2025</span>
+            <strong>BCA &middot; 9.1 CGPA</strong>
+          </button>
+          <button class="chapter-tab" role="tab" aria-selected="false" data-chapter="sagility">
+            <span class="tab-year">Jan 2026 &ndash; Sep 2026</span>
+            <strong>Sagility India</strong>
+          </button>
+          <button class="chapter-tab" role="tab" aria-selected="false" data-chapter="next">
+            <span class="tab-year">What&rsquo;s Next</span>
+            <strong>Data Analyst</strong>
+          </button>
+        </div>
+
+        <div class="chapter-card reveal" id="chapterCard" role="tabpanel">
+          <!-- Populated dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Case Study Labs -->
+    <section class="section" id="labs">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">Interactive Case Studies</span>
+          <h2>Play with the <em>actual numbers</em></h2>
+          <p>
+            No generic Kaggle churn demos. Switch projects, click toggles, and test scenarios on two operations datasets built around industries I genuinely understand.
+            <span class="sim-chip">100% Synthetic Simulated Data</span>
+          </p>
+        </div>
+
+        <div class="lab-switcher lab-switcher-3 reveal" role="tablist" aria-label="Portfolio project selector">
+          <button class="lab-pill active" role="tab" aria-selected="true" data-lab="dorm">
+            <span class="pill-index">01</span>
+            <span class="pill-text">
+              <strong>DORM FURNITURE</strong>
+              <small>Manufacturing, Margin &amp; SLA BI &middot; Aug&ndash;Dec 2026</small>
+            </span>
+          </button>
+          <button class="lab-pill" role="tab" aria-selected="false" data-lab="healthcare">
+            <span class="pill-index">02</span>
+            <span class="pill-text">
+              <strong>Healthcare Claims</strong>
+              <small>SLA Breach Prediction &amp; Triage &middot; Jun&ndash;Dec 2026</small>
+            </span>
+          </button>
+          <button class="lab-pill" role="tab" aria-selected="false" data-lab="geldium">
+            <span class="pill-index">03</span>
+            <span class="pill-text">
+              <strong>Tata iQ &middot; Geldium</strong>
+              <small>Credit Delinquency EDA &amp; AI Strategy &middot; Forage</small>
+            </span>
+          </button>
+        </div>
+
+        <!-- LAB 1: DORM FURNITURE -->
+        <div class="lab-panel active" id="lab-dorm" role="tabpanel">
+          <div class="lab-overview">
+            <div>
+              <div class="stack-row">
+                <span>Excel (Power Query)</span>
+                <span>SQL (MySQL)</span>
+                <span>Power BI</span>
+                <span>Python (Pandas)</span>
+              </div>
+              <h3>From raw enquiry chaos to factory bottleneck &amp; margin control</h3>
+              <p>
+                A 6-table Star Schema unifying <strong>2,450 dirty enquiries</strong> (50 duplicate IDs, 126 blank/invalid lead sources cleaned), <strong>1,110 multi-stage orders</strong>, and <strong>504 post-delivery 30-day SLA claims</strong> &mdash; accurately separating manufactured steel/iron furniture from resold mattresses &amp; pillows.
+              </p>
+            </div>
+            <div class="overview-kpis">
+              <div><strong class="accent-terracotta">&#8377;67.14L</strong><span>Steel margin erosion</span></div>
+              <div><strong class="accent-sage">3.2&times;</strong><span>Faster lead win lift</span></div>
+              <div><strong class="accent-gold">12.8&times;</strong><span>Peak SLA breach jump</span></div>
+            </div>
+          </div>
+
+          <div class="widgets-grid">
+            <!-- Widget A: Speed-to-Lead Simulator -->
+            <article class="widget-card">
+              <div class="widget-head">
+                <span class="widget-tag">Funnel Simulator</span>
+                <h4>How fast must sales respond?</h4>
+                <p>Click a response-time window to see how conversion collapses.</p>
+              </div>
+              <div class="seg-buttons" id="speedButtons">
+                <button type="button" class="seg-btn active" data-speed="lt2">&lt; 2 hrs</button>
+                <button type="button" class="seg-btn" data-speed="2to12">2&ndash;12 hrs</button>
+                <button type="button" class="seg-btn" data-speed="12to24">12&ndash;24 hrs</button>
+                <button type="button" class="seg-btn" data-speed="24plus">24+ hrs</button>
+              </div>
+              <div class="gauge-layout">
+                <svg class="radial-gauge" viewBox="0 0 120 120" aria-label="Win rate gauge">
+                  <circle class="gauge-track" cx="60" cy="60" r="50" />
+                  <circle class="gauge-fill" id="speedGaugeArc" cx="60" cy="60" r="50" />
+                  <text class="gauge-value" id="speedGaugeText" x="60" y="61" text-anchor="middle">65.3%</text>
+                  <text class="gauge-sub" x="60" y="77" text-anchor="middle">WIN RATE</text>
+                </svg>
+                <div class="gauge-stats">
+                  <div><span>Enquiries</span><strong id="speedN">678</strong></div>
+                  <div><span>Won Orders</span><strong id="speedWon">443</strong></div>
+                  <p class="widget-insight" id="speedInsight">Replying within 2 hours drives <strong>3.2&times; higher conversion</strong> than waiting over a day.</p>
+                </div>
+              </div>
+            </article>
+
+            <!-- Widget B: Factory Bottleneck Toggle -->
+            <article class="widget-card">
+              <div class="widget-head">
+                <span class="widget-tag">Stage Bottlenecks</span>
+                <h4>Where does peak season jam up?</h4>
+                <p>Toggle seasons to compare average fabrication hours per order.</p>
+              </div>
+              <div class="seg-buttons" id="seasonButtons">
+                <button type="button" class="seg-btn active" data-season="off">Off-Peak (Sep&ndash;Apr)</button>
+                <button type="button" class="seg-btn" data-season="peak">Peak Rush (May&ndash;Aug)</button>
+              </div>
+              <div class="sla-banner" id="seasonSlaBanner">
+                Order SLA breach rate: <strong>0.6%</strong> (524 off-peak orders)
+              </div>
+              <div class="bar-chart" id="stageBars"></div>
+            </article>
+
+            <!-- Widget C: Margin Erosion by Segment -->
+            <article class="widget-card">
+              <div class="widget-head">
+                <span class="widget-tag">Margin Leakage</span>
+                <h4>Who loses the most margin?</h4>
+                <p>Quoted vs. realised gross margin across manufactured orders.</p>
+              </div>
+              <div class="split-callout">
+                <div><span>Manufactured</span><strong>27.55% &rarr; 26.47%</strong></div>
+                <div><span>Resold Mix</span><strong>7.50% margin</strong></div>
+              </div>
+              <div class="bar-chart compact" id="marginBars"></div>
+            </article>
+
+            <!-- Widget D: Claims Pareto Twist -->
+            <article class="widget-card">
+              <div class="widget-head">
+                <span class="widget-tag">Pareto Twist</span>
+                <h4>Volume vs. actual SLA breaches</h4>
+                <p>Switch views &mdash; the loud complaints aren&rsquo;t always the late ones.</p>
+              </div>
+              <div class="seg-buttons" id="paretoButtons">
+                <button type="button" class="seg-btn active" data-pareto="volume">By Ticket Volume (504)</button>
+                <button type="button" class="seg-btn" data-pareto="breaches">By SLA Breaches (61)</button>
+              </div>
+              <div class="bar-chart compact" id="dormParetoBars"></div>
+              <p class="widget-insight" id="dormParetoNote">Top 3 categories drive <strong>62.3%</strong> of post-delivery ticket volume.</p>
+            </article>
+          </div>
+
+          <div class="rec-strip">
+            <span class="rec-label">Key Recommendations</span>
+            <ul>
+              <li>Enforce a <strong>&lt;2h first-response SLA</strong> on WhatsApp &amp; bulk web leads.</li>
+              <li>Add pre-May <strong>welding &amp; powder-coating buffers</strong> before admission season rush.</li>
+              <li>Cap tender quote validity at <strong>14&ndash;15 days</strong> with steel-index escalation clauses.</li>
+              <li>Add transit edge-protection &amp; pre-dispatch GST invoice audits to cut 100% of SLA breaches.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- LAB 2: HEALTHCARE CLAIMS -->
+        <div class="lab-panel" id="lab-healthcare" role="tabpanel">
+          <div class="lab-overview">
+            <div>
+              <div class="stack-row">
+                <span>Excel</span>
+                <span>SQL (MySQL)</span>
+                <span>Python (Pandas)</span>
+                <span>Power BI</span>
+              </div>
+              <h3>Catching 30-day SLA breaches on Day 1 instead of Day 28</h3>
+              <p>
+                Built directly from my resolution-team domain: <strong>2,200 grievance &amp; appeal cases</strong> (2,138 closed, 62 active, <strong>30 Day-23+ critical</strong>) across <strong>18 examiners</strong>, combining SQL risk segmentation with a logistic-regression early-warning model.
+              </p>
+            </div>
+            <div class="overview-kpis">
+              <div><strong class="accent-terracotta">34.8%</strong><span>Closed breach rate</span></div>
+              <div><strong class="accent-sage">0.803</strong><span>Model ROC-AUC</span></div>
+              <div><strong class="accent-gold">71.9%</strong><span>Breach recall rate</span></div>
+            </div>
+          </div>
+
+          <div class="widgets-grid">
+            <!-- Widget 1: Logistic Regression Confusion Matrix -->
+            <article class="widget-card">
+              <div class="widget-head">
+                <span class="widget-tag">Predictive Model</span>
+                <h4>Logistic Regression Performance</h4>
+                <p>70/30 test split (<code>n = 642</code>) at early-warning threshold <code>0.35</code>.</p>
+              </div>
+              <div class="model-kpis">
+                <div><strong>41.9%</strong><span>Flagged High-Risk</span></div>
+                <div><strong>71.9%</strong><span>Recall</span></div>
+                <div><strong>58.0%</strong><span>Precision</span></div>
+                <div><strong>64.2%</strong><span>F1-Score</span></div>
+              </div>
+              <div class="conf-matrix" aria-label="Confusion matrix">
+                <div class="cm-cell cm-tp"><strong>156</strong><span>True Positive (Caught Breach)</span></div>
+                <div class="cm-cell cm-fp"><strong>113</strong><span>False Positive (Extra Check)</span></div>
+                <div class="cm-cell cm-fn"><strong>61</strong><span>False Negative (Missed)</span></div>
+                <div class="cm-cell cm-tn"><strong>312</strong><span>True Negative (Cleared)</span></div>
+              </div>
+              <p class="widget-insight">Operations trade-off: tuned threshold to <strong>0.35</strong> to favour catching breaches early over minimizing review flags.</p>
+            </article>
+
+            <!-- Widget 2: Interactive Breach Driver Comparison -->
+            <article class="widget-card">
+              <div class="widget-head">
+                <span class="widget-tag">Root-Cause Drivers</span>
+                <h4>What actually multiplies breach risk?</h4>
+                <p>Toggle between examiner workload skew and missing intake records.</p>
+              </div>
+              <div class="seg-buttons" id="driverButtons">
+                <button type="button" class="seg-btn active" data-driver="workload">Workload Skew</button>
+                <button type="button" class="seg-btn" data-driver="docs">Missing Documents</button>
+              </div>
+              <div class="driver-compare" id="driverCompare"></div>
+              <p class="widget-insight" id="driverNote"></p>
+            </article>
+
+            <!-- Widget 3: Grievance Categories Pareto -->
+            <article class="widget-card widget-wide">
+              <div class="widget-head">
+                <span class="widget-tag">Pareto Focus</span>
+                <h4>Top 3 categories drive <strong>64.1%</strong> of all 2,200 cases</h4>
+                <p>Fixing intake completeness &amp; appeal routing on these three frees most of the team&rsquo;s capacity.</p>
+              </div>
+              <div class="bar-chart compact" id="hcParetoBars"></div>
+            </article>
+          </div>
+
+          <div class="rec-strip">
+            <span class="rec-label">Key Recommendations</span>
+            <ul>
+              <li>Cap active queues at <strong>&le;85 cases/examiner</strong> by rebalancing work from the 4 overloaded examiners.</li>
+              <li>Trigger <strong>automated Day-5 missing-document nudges</strong> before cases stall past Day 15.</li>
+              <li>Fast-track the <strong>41.9% flagged high-risk cases</strong> on Day 1 instead of waiting for Day-23 escalation alerts.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- LAB 3: TATA iQ / GELDIUM (FORAGE COMPLETED SIMULATION) -->
+        <div class="lab-panel" id="lab-geldium" role="tabpanel">
+          <div class="lab-overview">
+            <div>
+              <div class="stack-row">
+                <span>Excel Cleaning &amp; PivotTables</span>
+                <span>EDA</span>
+                <span>Model Design</span>
+                <span>Collections Strategy</span>
+              </div>
+              <h3>Unpacking a counterintuitive credit delinquency dataset</h3>
+              <p>
+                Completed <strong>Tata GenAI Powered Data Analytics</strong> simulation (Forage): cleaned <strong>500 customer records</strong> (median imputation on <em>Income</em> 39, <em>Credit Score</em> 2, <em>Loan Balance</em> 29; 0 duplicate IDs; 4 utilization values &gt;100% investigated &amp; retained), ran full multi-slice EDA, and authored a logistic-regression plan, 2-page business report &amp; 5-slide Agentic AI collections deck.
+              </p>
+            </div>
+            <div class="overview-kpis">
+              <div><strong class="accent-terracotta">16.0%</strong><span>Overall delinquency</span></div>
+              <div><strong class="accent-sage">500</strong><span>Records audited</span></div>
+              <div><strong class="accent-gold">23.33%</strong><span>Excellent score rate!</span></div>
+            </div>
+          </div>
+
+          <div class="widgets-grid">
+            <!-- Widget 1: Interactive Segment Delinquency Explorer -->
+            <article class="widget-card widget-wide">
+              <div class="widget-head">
+                <span class="widget-tag">Interactive EDA Explorer</span>
+                <h4>Which customer slice carries the highest delinquency rate?</h4>
+                <p>Switch dimensions &mdash; watch why <strong>Credit Score alone</strong> fails to predict missed payments.</p>
+              </div>
+              <div class="seg-buttons" id="geldiumButtons">
+                <button type="button" class="seg-btn active" data-gdim="credit">Credit Score Group</button>
+                <button type="button" class="seg-btn" data-gdim="card">Card Type</button>
+                <button type="button" class="seg-btn" data-gdim="emp">Employment</button>
+                <button type="button" class="seg-btn" data-gdim="loc">Location</button>
+                <button type="button" class="seg-btn" data-gdim="age">Age Group</button>
+              </div>
+              <div class="bar-chart compact" id="geldiumBars"></div>
+              <p class="widget-insight" id="geldiumNote"></p>
+            </article>
+
+            <!-- Widget 2: Financial Profile Comparison -->
+            <article class="widget-card">
+              <div class="widget-head">
+                <span class="widget-tag">Mean Comparison</span>
+                <h4>Non-Delinquent vs. Delinquent Averages</h4>
+                <p>Subtle gaps confirm multi-feature risk beats single-metric cutoffs.</p>
+              </div>
+              <div class="profile-table">
+                <div class="pt-head"><span>Metric</span><span>Non-Delinq.</span><span>Delinquent</span><span>Diff</span></div>
+                <div class="pt-row"><span>Credit Utilization</span><span>48.85%</span><strong>50.69%</strong><em class="diff-up">+1.84 pp</em></div>
+                <div class="pt-row"><span>Debt-to-Income</span><span>29.74%</span><strong>30.63%</strong><em class="diff-up">+0.89 pp</em></div>
+                <div class="pt-row"><span>Avg. Income</span><span>107,335</span><strong>113,512</strong><em class="diff-up">+6,176</em></div>
+                <div class="pt-row"><span>Credit Score</span><span>575.20</span><strong>591.15</strong><em class="diff-up">+15.95</em></div>
+                <div class="pt-row"><span>Loan Balance</span><span>48,555</span><strong>48,132</strong><em class="diff-down">&minus;423</em></div>
+              </div>
+            </article>
+
+            <!-- Widget 3: Deliverables & Honest Scope -->
+            <article class="widget-card">
+              <div class="widget-head">
+                <span class="widget-tag">Completed Deliverables</span>
+                <h4>From Excel hygiene to responsible AI plan</h4>
+                <p>Model plan designed (not trained on this dataset) with fairness &amp; audit checks.</p>
+              </div>
+              <ul class="deliv-list">
+                <li><strong>Task 1 &mdash; Data Cleaning &amp; EDA:</strong> Verified 3,000 monthly payment cells (0 blanks) and flagged 141 inconsistent payment histories for review.</li>
+                <li><strong>Task 2 &mdash; Predictive Model Plan:</strong> Proposed Logistic Regression using 5 key features (Utilization, DTI, Missed Payments, Score, Income) evaluated against an 84% majority baseline.</li>
+                <li><strong>Task 3 &mdash; Business Report:</strong> Designed an 8-week SMART SMS outreach pilot targeting a 10% relative reduction in 30-day delinquency.</li>
+                <li><strong>Task 4 &mdash; Agentic AI Deck:</strong> Built a 5-slide collections strategy featuring human-in-the-loop review &amp; fairness guardrails.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Matrix -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">Capabilities</span>
+          <h2>What I can <em>actually do</em> with data</h2>
+          <p>Focused on concrete analytical operations &mdash; not just a laundry list of logos.</p>
+        </div>
+
+        <div class="filter-row reveal" id="skillFilters">
+          <button type="button" class="filter-chip active" data-filter="all">All Capabilities</button>
+          <button type="button" class="filter-chip" data-filter="analysis">Data Analysis</button>
+          <button type="button" class="filter-chip" data-filter="ops">Ops &amp; SLA</button>
+          <button type="button" class="filter-chip" data-filter="sql">Excel &amp; SQL</button>
+          <button type="button" class="filter-chip" data-filter="bi">BI &amp; Python</button>
+        </div>
+
+        <div class="skills-deck reveal" id="skillsDeck">
+          <article class="skill-card" data-cat="analysis">
+            <span class="skill-cat">Data Analysis</span>
+            <h3>Cleaning, Deduplication &amp; Reconciliation</h3>
+            <p>Spotting duplicate IDs, mixed date formats, inconsistent labels, missing fields and claim-amount mismatches before modelling.</p>
+          </article>
+          <article class="skill-card" data-cat="analysis">
+            <span class="skill-cat">Data Analysis</span>
+            <h3>EDA, Trend &amp; Anomaly Detection</h3>
+            <p>Uncovering seasonal spikes, complaint surges (like digital gold fluctuations) and recurring operational failure signals.</p>
+          </article>
+          <article class="skill-card" data-cat="ops">
+            <span class="skill-cat">Ops &amp; SLA</span>
+            <h3>30-Day SLA Ageing &amp; Backlog Triage</h3>
+            <p>Building ageing buckets, daily closure pacing and Day-23+ breach-risk watchlists so urgent queues never slip.</p>
+          </article>
+          <article class="skill-card" data-cat="ops">
+            <span class="skill-cat">Ops &amp; SLA</span>
+            <h3>Root-Cause &amp; Pareto 80/20 Analysis</h3>
+            <p>Separating high-volume noise from true SLA breach drivers so teams fix the 20% of causes creating most delays.</p>
+          </article>
+          <article class="skill-card" data-cat="sql">
+            <span class="skill-cat">Excel &amp; SQL</span>
+            <h3>Excel Power Query, PivotTables &amp; Lookups</h3>
+            <p>Repeatable ETL pipelines, conditional formatting trackers, dynamic aggregations and automated ops scorecards.</p>
+          </article>
+          <article class="skill-card" data-cat="sql">
+            <span class="skill-cat">Excel &amp; SQL</span>
+            <h3>SQL CTEs, Window Functions &amp; Percentiles</h3>
+            <p>Multi-table joins, funnel conversion queries, P50/P90 bottleneck checks, rolling metrics and risk segmentation in MySQL.</p>
+          </article>
+          <article class="skill-card" data-cat="bi">
+            <span class="skill-cat">BI &amp; Python</span>
+            <h3>Power BI Star Schema &amp; Executive Dashboards</h3>
+            <p>Interactive drill-through reporting, clean KPI narratives, stakeholder-ready storytelling and error QA feedback.</p>
+          </article>
+          <article class="skill-card" data-cat="bi">
+            <span class="skill-cat">BI &amp; Python</span>
+            <h3>Python (Pandas) &amp; Predictive Risk Scoring</h3>
+            <p>Data wrangling, EDA and baseline logistic-regression models evaluated via Precision, Recall, F1-score and ROC-AUC.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Credentials -->
+    <section class="section" id="credentials">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">Credentials</span>
+          <h2>Education &amp; <em>verified learning</em></h2>
+        </div>
+
+        <div class="cred-grid reveal">
+          <article class="cred-card cred-edu">
+            <span class="cred-tag">Education</span>
+            <h3>Bachelor of Computer Applications (BCA)</h3>
+            <p class="cred-org">Shridevi Degree College, Tumkur</p>
+            <div class="edu-highlight">
+              <strong>9.1 / 10 CGPA</strong>
+              <span>Graduated Aug 2025</span>
+            </div>
+          </article>
+
+          <a class="cred-card cred-link" href="https://www.theforage.com/completion-certificates/ifobHAoMjQs9s6bKS/gMTdCXwDdLYoXZ3wG_ifobHAoMjQs9s6bKS_6b13317ed20019c55751ce00_1798047327852_completion_certificate.pdf" target="_blank" rel="noopener">
+            <span class="cred-tag">Forage &middot; Job Simulation</span>
+            <h3>GenAI Powered Data Analytics</h3>
+            <p class="cred-org">Tata</p>
+            <span class="verify-cta">Verify Certificate PDF ↗</span>
+          </a>
+
+          <a class="cred-card cred-link" href="https://www.theforage.com/completion-certificates/MBA4MnZTNFEoJZGnk/wNge9cjzNTXD2acrv_MBA4MnZTNFEoJZGnk_6b13317ed20019c55751ce00_1798050934563_completion_certificate.pdf" target="_blank" rel="noopener">
+            <span class="cred-tag">Forage &middot; Job Simulation</span>
+            <h3>Wealth Management Operations</h3>
+            <p class="cred-org">Goldman Sachs &middot; Trade Fail Report (7.9M + 500K pending txns) &amp; 9-sheet Excel plan</p>
+            <span class="verify-cta">Verify Certificate PDF ↗</span>
+          </a>
+
+          <a class="cred-card cred-link" href="https://www.kaggle.com/learn/certification/nooorrrrrr/pandas" target="_blank" rel="noopener">
+            <span class="cred-tag">Kaggle &middot; Certification</span>
+            <h3>Pandas</h3>
+            <p class="cred-org">Data Manipulation &amp; Analysis in Python</p>
+            <span class="verify-cta">Verify Credential ↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Warm Contact Footer -->
+    <section class="contact-band" id="contact">
+      <div class="container contact-inner reveal">
+        <span class="kicker light">Let&rsquo;s Talk</span>
+        <h2>Looking for a thoughtful analyst who <em>owns the numbers</em>?</h2>
+        <p>
+          I&rsquo;m based in Bengaluru and excited to contribute to Data Analyst, Operations Analytics, or Business Intelligence teams. Grab a coffee, explore the labs, and let&rsquo;s chat!
+        </p>
+        <div class="contact-actions">
+          <button type="button" class="btn btn-cream copy-email-btn" data-email="noorafifa39@gmail.com">
+            Copy noorafifa39@gmail.com
+          </button>
+          <a href="https://www.linkedin.com/in/noor-afifa-7289b8249" target="_blank" rel="noopener" class="btn btn-outline-light">LinkedIn ↗</a>
+          <a href="https://github.com/NoorAfifa" target="_blank" rel="noopener" class="btn btn-outline-light">GitHub ↗</a>
+          <a href="resume.html" target="_blank" rel="noopener" class="btn btn-outline-light">View Resume ↗</a>
+        </div>
+        <div class="footer-meta">
+          <span>+91 81976 72367</span>
+          <span>&bull;</span>
+          <span>Bengaluru, Karnataka, India</span>
+          <span>&bull;</span>
+          <span>&copy; 2026 Noor Afifa</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
